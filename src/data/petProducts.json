@@ -1,0 +1,85 @@
+  {
+  "petProducts": [
+    {
+      "id": 1,
+      "name": "Premium Dog Food - Adult Formula",
+      "category": "Dog/Cat Food",
+      "image": "formula",
+      "description": "High-quality nutrition for adult dogs with real chicken and vegetables. Perfect balance of protein and nutrients.",
+      "price": 49.99
+    },
+    {
+      "id": 2,
+      "name": "Interactive Puzzle Toy",
+      "category": "Toys",
+      "image": "puzzle-toy",
+      "description": "Mental stimulation toy that keeps your pet engaged and helps reduce boredom. Great for training.",
+      "price": 24.99
+    },
+    {
+      "id": 3,
+      "name": "Professional Grooming Kit",
+      "category": "Grooming Essentials",
+      "image": "grooming",
+      "description": "Complete grooming set with brush, comb, nail clippers, and shampoo. Everything you need for pet care.",
+      "price": 89.99
+    },
+    {
+      "id": 4,
+      "name": "Cozy Pet Bed - Large",
+      "category": "Bedding and Apparel",
+      "image": "bedding",
+      "description": "Ultra-soft orthopedic pet bed with removable cover. Perfect for senior pets or pets with joint issues.",
+      "price": 79.99
+    },
+    {
+      "id": 5,
+      "name": "Omega-3 Fish Oil Supplement",
+      "category": "Health Supplements",
+      "image": "supplements",
+      "description": "Premium fish oil supplement for healthy skin, shiny coat, and joint support. Vet recommended.",
+      "price": 34.99
+    },
+    {
+      "id": 6,
+      "name": "Kitten Starter Pack Food",
+      "category": "Dog/Cat Food",
+      "image": "dog-food",
+      "description": "Specially formulated nutrition for growing kittens. Rich in DHA for brain and eye development.",
+      "price": 39.99
+    },
+    {
+      "id": 7,
+      "name": "Rope Tug Toy",
+      "category": "Toys",
+      "image": "rope-toy",
+      "description": "Durable cotton rope toy perfect for interactive play and dental health. Great for medium to large dogs.",
+      "price": 12.99
+    },
+    {
+      "id": 8,
+      "name": "Waterless Shampoo Spray",
+      "category": "Grooming Essentials",
+      "image": "shampoo",
+      "description": "Convenient waterless shampoo for quick cleaning between baths. Natural ingredients, pleasant scent.",
+      "price": 19.99
+    },
+    {
+      "id": 9,
+      "name": "Heated Pet Blanket",
+      "category": "Bedding and Apparel",
+      "image": "heated-blanket",
+      "description": "Self-warming pet blanket that reflects body heat. Perfect for older pets or cold climates.",
+      "price": 45.99
+    },
+    {
+      "id": 10,
+      "name": "Probiotics for Digestive Health",
+      "category": "Health Supplements",
+      "image": "antibiotics",
+      "description": "Advanced probiotic formula to support digestive health and immune system. Chicken flavored for easy administration.",
+      "price": 29.99
+    }
+  ]
+}
+
